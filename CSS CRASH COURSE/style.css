@@ -1,0 +1,37 @@
+
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap'); */
+
+h3{
+    color: #00f;
+    background-color: #ffe4c4;
+    font-weight: lighter;
+}
+
+div{
+    /* WIDTH AND HEIGHT */
+    width: 100%;
+    /* max-width: 300px; */
+    max-width: 70vw;
+    /* height: 200px; */
+    /* height: 100vh; */
+
+    /* COLOR */
+    background-color: yellow;
+    color: #f00;
+
+    /* FONTS */
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Inter, sans-serif;
+
+    /* BORDER  CSS PROPERTIES*/
+    /* border-width: 4px;
+    border-style: solid;
+    border-color: green; */
+
+    /* BORDER SHORTHAND */
+    border: 5px solid green;
+
+
+
+}

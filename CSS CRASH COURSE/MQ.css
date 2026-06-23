@@ -1,0 +1,64 @@
+.title {
+    font-size: 52px;
+}
+
+.paragraph{
+    font-size: 24px;
+}
+
+@media (max-width: 640px) {
+    .title{
+        font-size: 36px;
+    }
+
+    .paragraph{
+        font-size: 20px;
+    }
+}
+@media (max-width: 480px) {
+    .title{
+        font-size: 32px;
+    }
+
+    .paragraph{
+        font-size: 16px;
+    }
+}
+
+/* PSEUDOSELECTORS */
+button{
+    transition: 300ms;
+
+}
+
+button:hover {
+    opacity: 30%;
+    background-color: brown;
+    padding: 4px;
+}
+.paragraph-2::before{
+    content: "Hey, I am ";
+}
+.paragraph-2::after{
+    content: " Nice to meet you ";
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.paragraph-3 {
+    /* transform: translate(16px, 16px); */
+    transform: translateY(16px);
+    animation: pointdown 1000ms infinite alternate-reverse;
+    /* animation: pointdown 1000ms 6 alternate-reverse; */
+}
+
+@keyframes pointdown {
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(16px);
+        
+    }
+}

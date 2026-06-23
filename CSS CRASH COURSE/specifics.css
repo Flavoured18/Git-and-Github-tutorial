@@ -1,0 +1,55 @@
+/* SPECIFICITY: SELECTORS, CLASSES AND IDs */
+/* CSS-SPECIFICITY refers to the prioritization of certain styles over others */
+/* Least specificity: Generics --> Classes --> IDs: Most specificity */
+
+p {
+    color: red;
+    /* color: red !important; */
+}
+
+.paragraph-1 {
+    color: blue;
+}
+
+/* NOTE: Using a class name to target elements is more specific than using a generic name selector and as such the former would get prioritized */
+
+#first-paragraph {
+    color: rgb(10, 142, 10);
+}
+
+/* BOX MODEL */
+/* Content, padding, border, margin */
+
+.box {
+    width: 200px;
+    border:5px solid red;
+    /* padding: 16px; */
+    padding: 10px 16px;
+    margin: 12px;
+    /* box-sizing: content-box; */
+    box-sizing: border-box; 
+}
+
+span {
+    width: 200px;
+    height: 100px;
+    /* This didn't work because they are inline elements. thus, we cannot set the width and heights of inline elements except they are embedded in block level elements*/
+}
+
+/* ADVANCED CSS PROPERTIES: Display and Position */
+.title {
+    background-color: red;
+    color: white;
+    font-size: 24px;
+    position: relative;
+    top: 40px;
+    left: 30px;
+}
+.title-1 {
+    background-color: green;
+    color: white;
+    font-size: 24px;
+    position: absolute;
+    top: 40px;
+    left: 30px;
+}
